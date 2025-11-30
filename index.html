@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Site</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header id="hero">
+        <video autoplay muted loop id="video-background">
+            <source src="portfolio.mp4" type="video/mp4">
+        </video>
+
+        <nav class="navbar">
+            <span class="logo">My Portfolio</span>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contacts</a></li>
+            </ul>
+
+            <!-- Hamburger Always Visible -->
+            <button class="menu-toggle" id="menu-button" aria-expanded="false">☰</button>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Abibsha Ghaju</h1>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="content-box">
+                <h2>About Me</h2>
+                <img src="photo.png" alt="Abibsha" width="200">
+                <p>Hello! My name is Abibsha Ghaju. I am currently 19 years old.</p>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="content-box">
+                <h2>Education</h2>
+                <p>I am studying BSc(Hons) Computer Science at Herald College Kathmandu.
+                   I completed my +2 in Science from Global School of Science with grade A.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Projects</h2>
+
+            <div id="projects-grid">
+
+            <div class="project-card">
+                <img src="images/portfolio.png" class="project-img" alt="Portfolio Website">
+                <h3>Portfolio Website</h3>
+                <p>A modern responsive portfolio website using HTML, CSS (Flex + Grid), and JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="images/banking.png" class="project-img" alt="Java Banking System">
+                <h3>Java Banking System</h3>
+                <p>Built with Java OOP concepts like classes, objects, inheritance, encapsulation.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="images/python.png" class="project-img" alt="Python Root Finder">
+                <h3>Python Root Finder</h3>
+                <p>Implemented Bisection and Newton-Raphson methods and verified using SciPy.</p>
+            </div>
+
+            </div>
+        </section>
+
+        <section id="interests">
+            <div class="content-box">
+                <h2>Interests & Hobbies</h2>
+                <p>I love web designing, travelling, exploring, listening to music, and scrolling through my phone.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-box">
+                <h2>Contact Me</h2>
+
+                <form id="contact-form">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div id="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>&copy; 2025, Abibsha</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
